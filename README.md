@@ -49,3 +49,9 @@ The benches above were ran on a mac m1, spider on linux arm machines performs ab
 ## Issues
 
 Please submit a Github issue for any issues found.
+
+## Also from Spider
+
+Spider Shield is a free firewall for Mac, Windows, Linux and Android. It blocks ads, trackers and malware in every app, where a browser extension covers only the browser. Instead of a subscription, Shield shares a little of your spare bandwidth so Spider's customers can load public websites.
+
+[Get Spider Shield](https://spider.cloud/shield/?utm_source=github&utm_medium=readme&utm_campaign=shield-oss&utm_content=spider-py)
