@@ -2,6 +2,8 @@
 
 The [spider](https://github.com/spider-rs/spider) project ported to Python.
 
+> **Status:** This package is built on the open source spider crate, and 2.54 is the final feature version of that crate. Security fixes to the crate still ship as 2.54.x releases. New engine work now happens in the private code behind [Spider Cloud](https://spider.cloud/?utm_source=github&utm_medium=readme&utm_campaign=spider-py&utm_content=status).
+
 ## Getting Started
 
 1. `pip install spider_rs`
