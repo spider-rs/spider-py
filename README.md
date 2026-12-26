@@ -2,7 +2,7 @@
 
 The [spider](https://github.com/spider-rs/spider) project ported to Python.
 
-> **Status:** This package is built on the open source spider crate, and 2.54 is the final feature version of that crate. Security fixes to the crate still ship as 2.54.x releases. New engine work now happens in the private code behind [Spider Cloud](https://spider.cloud/?utm_source=github&utm_medium=readme&utm_campaign=spider-py&utm_content=status).
+If you would rather not run the crawler yourself, Spider also has a [hosted web scraping API](https://spider.cloud/web-scraper/?utm_source=github&utm_medium=readme&utm_campaign=spider-py) you can try from the browser.
 
 ## Getting Started
 
@@ -23,8 +23,6 @@ asyncio.run(main())
 ```
 
 View the [examples](./examples/) to learn more.
-
-If you would rather not run the crawler yourself, Spider also has a [hosted web scraping API](https://spider.cloud/web-scraper/?utm_source=github&utm_medium=readme&utm_campaign=spider-py) you can try from the browser.
 
 ## Development
 
